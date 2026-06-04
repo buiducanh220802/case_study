@@ -10,7 +10,14 @@
 > **Mục tiêu:** Xây dựng hệ thống học máy hỗ trợ sàng lọc y tế tuyến đầu, kết hợp đánh giá thực chứng bằng thống kê suy diễn.
 
 ---
+## 👥 Đội ngũ thực hiện (Team Members & Contributions)
 
+| STT | Họ và tên | Tỷ lệ đóng góp | Vai trò phân công |
+| :---: | :--- | :---: | :--- |
+| 1 | **Bùi Đức Anh** | `80%` | Trưởng nhóm, Xây dựng mô hình Học máy, Phân tích thống kê & Báo cáo |
+| 2 | **Trương Việt Anh** | `20%` | Thành viên, Hỗ trợ Tiền xử lý dữ liệu (EDA) & Trực quan hóa |
+
+*(Tỷ lệ đóng góp được thống nhất và đánh giá dựa trên khối lượng công việc thực tế của dự án).*
 ## 📌 1. Tổng quan Dự án (Project Overview)
 Dự án này là một Case Study Khoa học Dữ liệu ứng dụng toàn diện (End-to-End) nhằm xây dựng hệ thống **Cảnh báo sớm rủi ro Tự kỷ ở trẻ nhỏ (12-36 tháng tuổi)**. 
 
