@@ -35,9 +35,10 @@ Thay vì chỉ áp dụng Machine Learning một cách máy móc, dự án kết
 Dự án được triển khai qua 3 giai đoạn phân tích chuyên sâu:
 
 1. **Khám phá Dữ liệu (EDA):** Trực quan hóa dữ liệu bằng `Radar Chart`, `Heatmap` và `Bar Chart` để tìm ra "Dấu vân tay hành vi" (Behavioral Fingerprints).
-2. **Thống kê Suy diễn (Statistical Inference):** * Áp dụng **Permutation Test** (Mô phỏng 5000 lần) để kiểm định A/B các yếu tố nhân khẩu học.
+2. **Thống kê Suy diễn (Statistical Inference):**
+   * Áp dụng **Permutation Test** (Mô phỏng 5000 lần) để kiểm định A/B các yếu tố nhân khẩu học.
    * Áp dụng **Chi-Square Test of Independence** để đánh giá sức mạnh phân loại thực sự của 10 hành vi.
-3. **Machine Learning Pipeline:** Xây dựng mô hình phân lớp chuẩn công nghiệp sử dụng `ColumnTransformer` (`OneHotEncoder` + `StandardScaler`) kết hợp thuật toán `KNeighborsClassifier`.
+4. **Machine Learning Pipeline:** Xây dựng mô hình phân lớp chuẩn công nghiệp sử dụng `ColumnTransformer` (`OneHotEncoder` + `StandardScaler`) kết hợp thuật toán `KNeighborsClassifier`.
 
 ---
 
