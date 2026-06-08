@@ -23,6 +23,8 @@ Dự án này là một Case Study Khoa học Dữ liệu ứng dụng toàn di�
 
 Thay vì chỉ áp dụng Machine Learning một cách máy móc, dự án kết hợp chặt chẽ giữa **Khám phá Dữ liệu (EDA)**, **Thống kê Suy diễn (A/B Testing, Chi-Square)** và **Học máy (k-NN Pipeline)** để giải thích tính nhân quả và đảm bảo độ tin cậy lâm sàng của một mô hình y tế.
 
+---
+
 ## 📊 2. Mô tả Dữ liệu (Dataset)
 * **Nguồn:** Kaggle (Dựa trên công cụ sàng lọc lâm sàng Q-Chat-10 của Fadi Fayez Thabtah).
 * **Quy mô:** ~1.054 mẫu, 18 đặc trưng.
@@ -49,7 +51,7 @@ Dự án được triển khai qua 3 giai đoạn phân tích chuyên sâu:
 * Bất ngờ: **Tiền sử gia đình (Di truyền)** không cho thấy sự khác biệt mang ý nghĩa thống kê trong tập dữ liệu này ($p-value = 0.7056$).
 
 ### 🧩 Dấu vân tay Hành vi: EDA vs. Thống kê (RQ2)
-* Mặc dù trực quan hóa EDA cho thấy **A7** (Thiếu đồng cảm) xuất hiện nhiều nhất, nhưng kiểm định toán học Chi-bình phương (Chi-Square Test) lại chứng minh **A9** (Không phản ứng khi gọi tên), **A6** (Không theo dõi ánh mắt) và **A5** (Chơi rập khuôn) mới là những dấu hiệu có sức mạnh phân loại sắc bén nhất. 
+* Mặc dù trực quan hóa EDA cho thấy **A7** (Thiếu đồng cảm) xuất hiện nhiều nhất, nhưng kiểm định toán học Chi-bình phương (Chi-Square Test) lại chứng minh **A9** (Không phản ứng khi gọi tên), **A6** (Không theo dõi ánh mắt) và **A5** (Chơi rập khuôn) mới là những dấu hiệu có sức mạnh phân loại sắc bén nhất.
 * Sự xuất hiện của lỗi A9 ở một đứa trẻ mang lại một tín hiệu chẩn đoán gần như tuyệt đối (Discriminative Power cao nhất).
 
 ---
